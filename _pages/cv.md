@@ -6,8 +6,5 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-
-<iframe src="/files/Jun26_CV.pdf" width="100%" height="500" frameborder="no" border="0" marginwidth="0" marginheight="0"></iframe>
-
-You can download a PDF copy of my CV [here](/files/Jun26_CV.pdf). Updated early June 2026.
+A PDF copy of my CV is available upon reasonable request. Please reach out via the email button!
 {% include base_path %}
