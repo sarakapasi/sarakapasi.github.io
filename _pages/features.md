@@ -11,12 +11,14 @@ I, as well as work I have contributed to, have been mentioned in a couple of art
 
 Southeast Analog press coverage:
 - [Georgia Tech Research Communications](https://news.research.gatech.edu/feature/space-mission)
--  [Georgia Public Broadcasting](https://www.gpb.org/news/2026/08/19/georgia-tech-students-complete-first-simulated-mars-mission)
+- [Georgia Public Broadcasting](https://www.gpb.org/news/2026/08/19/georgia-tech-students-complete-first-simulated-mars-mission)
 - [11 Alive](https://www.11alive.com/video/news/local/georgia-tech-students-simulate-mars-habitat/85-601a1abc-4009-41e7-b7c0-2b17a503c7a5)
 - [Atlanta News First](https://www.atlantanewsfirst.com/2026/08/18/georgia-tech-students-complete-mars-simulation-mission/)
 - [Fox 5 Atlanta](https://www.fox5atlanta.com/news/why-georgia-tech-students-living-missile-silo)
 
-Georgia Tech GRFP recipients: [Georgia Tech article](https://www.gatech.edu/news/2026/05/21/georgia-tech-students-and-alumni-awarded-prestigious-nsf-fellowships)
+Georgia Tech GRFP recipients: 
+- [Georgia Tech article](https://www.gatech.edu/news/2026/05/21/georgia-tech-students-and-alumni-awarded-prestigious-nsf-fellowships)
+- [Coulter BME article](https://bme.gatech.edu/news/coulter-bme-celebrates-11-recipients-national-science-foundation-graduate-research-fellowship)
 
 Brooke Owens Fellowship: 
 - [Brooke Owens press release](https://www.brookeowensfellowship.org/blog/posts/classof2025)
