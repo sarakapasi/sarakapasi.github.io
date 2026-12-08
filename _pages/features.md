@@ -10,6 +10,7 @@ redirect_from:
 I, as well as work I have contributed to, have been mentioned in a couple of articles and media, listed below:
 
 Southeast Analog press coverage:
+- [Listen to the Aspiring Martians Podcast](https://www.aspiringmartians.com/episodes/inside-southeast-analog)
 - [Georgia Tech Research Communications](https://news.research.gatech.edu/feature/space-mission)
 - [Georgia Public Broadcasting](https://www.gpb.org/news/2026/08/19/georgia-tech-students-complete-first-simulated-mars-mission)
 - [11 Alive](https://www.11alive.com/video/news/local/georgia-tech-students-simulate-mars-habitat/85-601a1abc-4009-41e7-b7c0-2b17a503c7a5)
