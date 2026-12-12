@@ -1,5 +1,5 @@
 ---
-title: "The microbiome of the crayfish, <i> Procambarus clarkii </i> farmed under different growth conditions"
+title: "The Microbiome of the Crayfish, <i> Procambarus clarkii </i> Farmed under Different Growth Conditions"
 collection: talks
 type: "Poster"
 permalink: /talks/2025-11-20-presentation-ABRCMS
