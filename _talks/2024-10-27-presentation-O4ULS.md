@@ -7,5 +7,4 @@ venue: "2024 O4U Life Sciences Conference"
 date: 2024-10-27
 location: "Minneapolis, Minnesota"
 ---
-This work came out of my SURF summer research, where I worked a LOT with a rheometer and learned how to handle rats. And Ozempic.
 <img src='/images/SURFposter.png'>
