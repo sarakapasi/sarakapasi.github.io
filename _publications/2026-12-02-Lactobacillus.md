@@ -12,4 +12,4 @@ citation: 'Biggs, K. A., Bozorgzadeh, S., Murphy, M., Snapper, O., Aronson, N. C
 ---
 Here is a quick explainer (~ 2 min) explaining the work done in this paper! 
 <br/> <br/>
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/4VbvBnUY4UA/0.jpg)](http://www.youtube.com/watch?v=4VbvBnUY4UA "Lactobacillus Paper Explainer")
+[![Vaginal therapeutic applicator](http://img.youtube.com/vi/4VbvBnUY4UA/0.jpg)](http://www.youtube.com/watch?v=4VbvBnUY4UA "Lactobacillus Paper Explainer")
